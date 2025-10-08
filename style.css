@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: black;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  font-size: 30px;
+  color: #ffffff;
+  background: linear-gradient(90deg, #2c5364, #203a43, #0f2027);
+  padding: 25px;
+  border-radius: 20px;
+  margin: 30px auto;
+  width: 520px;
+  border: 3px solid #4a90e2;
+  box-shadow: 2px 4px 30px rgb(182, 223, 111);
+}
+
+form {
+  width: fit-content;
+  margin: auto;
+  padding: 10px;
+}
+fieldset {
+  border: 3px solid #4a90e2;
+  border-radius: 25px;
+  padding: 30px;
+  padding-right: 70px;
+  background: linear-gradient(
+    135deg,
+    rgba(26, 26, 46, 0.95),
+    rgba(22, 33, 62, 0.95)
+  );
+}
+legend {
+  color: #ffffff;
+  font-weight: 900;
+  font-size: 20px;
+  padding: 8px 25px;
+  background: linear-gradient(90deg, #4a90e2, #357abd);
+  border-radius: 15px;
+  border: 2px solid #5ca3e6;
+}
+table {
+  width: 100%;
+  border-radius: 0;
+}
+
+td {
+  padding: 12px 8px;
+}
+
+label {
+  color: #2fe0f7;
+  font-weight: 900;
+  font-size: 15px;
+}
+input,
+textarea,
+select {
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 15px;
+  width: fit-content;
+  background-color: #357abd;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+input[type="number"] {
+  width: 100%;
+  background: linear-gradient(135deg, #2c5364, #203a43);
+  color: white;
+  font-weight: 600;
+  border: 2px solid #4a90e2;
+}
+img {
+  height: 20px;
+  width: 20px;
+  display: none;
+}
+input[readonly] {
+  background-color: #357abd;
+}
+input[type="radio"] {
+  height: 50px;
+  width: 25px;
+  cursor: pointer;
+  border-radius: 30px;
+  color: #229954;
+}
+input[type="file"] {
+  width: fit-content;
+  background-color: #357abd;
+  color: aliceblue;
+  cursor: pointer;
+  border: 4px solid #5ca3e6;
+  border-radius: 30px;
+}
+input[type="submit"] {
+  background-color: #4ac6e2;
+  text-align: center;
+  font-size: 25px;
+  color: burlywood;
+  cursor: pointer;
+  width: fit-content;
+  border: 4px solid #7de056;
+  border-radius: 30px;
+  margin: 20px auto;
+  padding-right: 200px;
+}
+textarea {
+  resize: none;
+}
+p {
+  display: none;
+  color: #ffffff;
+  background: linear-gradient(90deg, #27ae60, #229954);
+  font-family: monospace;
+  font-size: 13px;
+  padding: 10px 15px;
+  border-radius: 10px;
+  margin: 8px 0;
+  border: 2px solid #2ecc71;
+  font-weight: 600;
+}
+input:focus + p {
+  display: block;
+}
+/* Show both valid and invalid images when field is focused */
+input[type="email"]:focus ~ img.valid,
+input[type="email"]:focus ~ img.invalid,
+input[name="age"]:focus ~ img.valid,
+input[name="age"]:focus ~ img.invalid {
+  display: inline-block;
+}
+* Success and error image styles */ input[type="email"]:focus:valid ~ img.valid,
+input[name="age"]:focus:in-range:valid ~ img.valid {
+  border: 3px solid #27ae60;
+  border-radius: 50%;
+  padding: 4px;
+  background: linear-gradient(135deg, #27ae60, #2ecc71);
+}
+
+input[type="email"]:focus:invalid ~ img.invalid,
+input[name="age"]:focus:out-of-range:invalid ~ img.invalid {
+  border: 3px solid #e74c3c;
+  border-radius: 50%;
+  padding: 4px;
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+}
